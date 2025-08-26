@@ -1,6 +1,8 @@
 # curesins startpage
 
-![curesins startpage logo](src/img/favicon.png)
+![curesins startpage Screenshot](src/img/screenshot.png)
+
+[![Try it now](https://img.shields.io/badge/Try%20It%20Now-Launch%20Demo-brightgreen?style=for-the-badge&logo=github)](https://cagatayuresin.github.io/curesins-startpage/)
 
 ---
 
@@ -20,12 +22,6 @@ Created by [Cagatay URESIN](https://github.com/cagatayuresin)
 [Customization](#customization) •
 [Development](#development) •
 [License](#license)
-
----
-
-![curesins startpage Screenshot](src/img/screenshot.png)
-
-[![Try it now](https://img.shields.io/badge/Try%20It%20Now-Launch%20Demo-brightgreen?style=for-the-badge&logo=github)](https://cagatayuresin.github.io/curesins-startpage/)
 
 ---
 
