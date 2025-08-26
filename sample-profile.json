@@ -1,0 +1,238 @@
+{
+  "version": "1.1",
+  "timestamp": "2025-08-26T15:30:00.000Z",
+  "categories": [
+    {
+      "id": "productivity",
+      "name": "Productivity",
+      "urls": [
+        {
+          "id": "gmail",
+          "url": "https://mail.google.com",
+          "name": "Gmail"
+        },
+        {
+          "id": "drive",
+          "url": "https://drive.google.com",
+          "name": "Google Drive"
+        },
+        {
+          "id": "calendar",
+          "url": "https://calendar.google.com",
+          "name": "Google Calendar"
+        },
+        {
+          "id": "trello",
+          "url": "https://trello.com",
+          "name": "Trello"
+        },
+        {
+          "id": "notion",
+          "url": "https://notion.so",
+          "name": "Notion"
+        },
+        {
+          "id": "asana",
+          "url": "https://asana.com",
+          "name": "Asana"
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "name": "Development",
+      "urls": [
+        {
+          "id": "github",
+          "url": "https://github.com",
+          "name": "GitHub"
+        },
+        {
+          "id": "stackoverflow",
+          "url": "https://stackoverflow.com",
+          "name": "Stack Overflow"
+        },
+        {
+          "id": "vscode",
+          "url": "https://code.visualstudio.com",
+          "name": "VS Code"
+        },
+        {
+          "id": "codepen",
+          "url": "https://codepen.io",
+          "name": "CodePen"
+        },
+        {
+          "id": "devdocs",
+          "url": "https://devdocs.io",
+          "name": "DevDocs"
+        },
+        {
+          "id": "mdn",
+          "url": "https://developer.mozilla.org",
+          "name": "MDN Web Docs"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social Media",
+      "urls": [
+        {
+          "id": "twitter",
+          "url": "https://twitter.com",
+          "name": "Twitter"
+        },
+        {
+          "id": "linkedin",
+          "url": "https://linkedin.com",
+          "name": "LinkedIn"
+        },
+        {
+          "id": "reddit",
+          "url": "https://reddit.com",
+          "name": "Reddit"
+        },
+        {
+          "id": "instagram",
+          "url": "https://instagram.com",
+          "name": "Instagram"
+        },
+        {
+          "id": "facebook",
+          "url": "https://facebook.com",
+          "name": "Facebook"
+        },
+        {
+          "id": "discord",
+          "url": "https://discord.com/app",
+          "name": "Discord"
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "urls": [
+        {
+          "id": "youtube",
+          "url": "https://youtube.com",
+          "name": "YouTube"
+        },
+        {
+          "id": "netflix",
+          "url": "https://netflix.com",
+          "name": "Netflix"
+        },
+        {
+          "id": "spotify",
+          "url": "https://open.spotify.com",
+          "name": "Spotify"
+        },
+        {
+          "id": "twitch",
+          "url": "https://twitch.tv",
+          "name": "Twitch"
+        },
+        {
+          "id": "disneyplus",
+          "url": "https://disneyplus.com",
+          "name": "Disney+"
+        },
+        {
+          "id": "primevideo",
+          "url": "https://primevideo.com",
+          "name": "Prime Video"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "name": "News & Weather",
+      "urls": [
+        {
+          "id": "bbc",
+          "url": "https://bbc.com/news",
+          "name": "BBC News"
+        },
+        {
+          "id": "cnn",
+          "url": "https://cnn.com",
+          "name": "CNN"
+        },
+        {
+          "id": "weather",
+          "url": "https://weather.com",
+          "name": "Weather"
+        },
+        {
+          "id": "reuters",
+          "url": "https://reuters.com",
+          "name": "Reuters"
+        },
+        {
+          "id": "hackernews",
+          "url": "https://news.ycombinator.com",
+          "name": "Hacker News"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "urls": [
+        {
+          "id": "amazon",
+          "url": "https://amazon.com",
+          "name": "Amazon"
+        },
+        {
+          "id": "ebay",
+          "url": "https://ebay.com",
+          "name": "eBay"
+        },
+        {
+          "id": "etsy",
+          "url": "https://etsy.com",
+          "name": "Etsy"
+        },
+        {
+          "id": "aliexpress",
+          "url": "https://aliexpress.com",
+          "name": "AliExpress"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "urls": [
+        {
+          "id": "coursera",
+          "url": "https://coursera.org",
+          "name": "Coursera"
+        },
+        {
+          "id": "edx",
+          "url": "https://edx.org",
+          "name": "edX"
+        },
+        {
+          "id": "udemy",
+          "url": "https://udemy.com",
+          "name": "Udemy"
+        },
+        {
+          "id": "khanacademy",
+          "url": "https://khanacademy.org",
+          "name": "Khan Academy"
+        }
+      ]
+    }
+  ],
+  "notes": "Welcome to curesins startpage!\n\nThis is a sample note. You can use this area to store quick notes, reminders, or any information you want to keep handy.\n\nTips:\n- Use drag and drop to rearrange categories and links\n- Click on category names to edit them\n- Use the profile menu to export your setup\n- Try different themes and languages\n- Choose your preferred search engine from the top\n- Use the calendar to keep track of important dates\n- Set a custom background image from the profile menu",
+  "theme": "dark",
+  "language": "en",
+  "searchEngine": "google",
+  "backgroundImage": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxleHBsb3JlLWZlZWR8MXx8fGVufDB8fHx8&w=1000&q=80"
+}

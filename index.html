@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>curesins startpage</title>
+    <meta name="description" content="A beautiful, customizable personal startpage with drag & drop functionality, theme switching, and bookmark management. Created by Cagatay URESIN.">
+    <meta name="keywords" content="curesins, startpage, dashboard, bookmarks, personal page, homepage, cagatay uresin">
+    <meta name="author" content="Cagatay URESIN">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://github.com/cagatayuresin">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="curesins startpage - Custom Dashboard">
+    <meta property="og:description" content="A beautiful, customizable personal startpage with drag & drop functionality, theme switching, and bookmark management.">
+    <meta property="og:image" content="src/img/favicon.png">
+    <meta property="og:url" content="https://github.com/cagatayuresin">
+    <meta property="og:site_name" content="curesins startpage">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="curesins startpage - Custom Dashboard">
+    <meta name="twitter:description" content="A beautiful, customizable personal startpage with drag & drop functionality, theme switching, and bookmark management.">
+    <meta name="twitter:image" content="src/img/favicon.png">
+    <meta name="twitter:creator" content="@cagatayuresin">
+    
+    <!-- Additional Meta -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="curesins startpage">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="src/img/favicon.png">
+    
+    <!-- External Resources -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/3.34.1/tabler-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <div class="theme-toggle" onclick="toggleTheme()">
+        <i id="themeIcon" class="ti ti-moon"></i>
+    </div>
+
+    <!-- Profile Management -->
+    <div class="profile-toggle" onclick="toggleProfileMenu()">
+        <i class="ti ti-user"></i>
+    </div>
+    
+    <div class="profile-menu" id="profileMenu">
+        <button class="profile-btn" onclick="exportProfile()">
+            <i class="ti ti-download"></i> <span id="exportText">Export Profile</span>
+        </button>
+        <button class="profile-btn" onclick="importProfile()">
+            <i class="ti ti-upload"></i> <span id="importText">Import Profile</span>
+        </button>
+        <button class="profile-btn" onclick="resetProfile()">
+            <i class="ti ti-refresh"></i> <span id="resetText">Reset Profile</span>
+        </button>
+        <div class="profile-divider"></div>
+        <button class="profile-btn" onclick="setAsStartpage()">
+            <i class="ti ti-home"></i> <span id="startpageText">Set as Startpage</span>
+        </button>
+        <div class="profile-divider"></div>
+        <button class="profile-btn" onclick="setBackgroundImage()">
+            <i class="ti ti-photo"></i> <span id="backgroundImageText">Set Background Image</span>
+        </button>
+        <div class="profile-divider"></div>
+        <div class="language-selector">
+            <div class="language-title" id="languageTitle">Language</div>
+            <select class="language-dropdown" id="languageSelect" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="tr">Türkçe</option>
+                <option value="de">Deutsch</option>
+                <option value="az">Azərbaycan</option>
+                <option value="zh">中文</option>
+                <option value="ja">日本語</option>
+                <option value="es">Español</option>
+                <option value="fi">Suomi</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="main-container">
+            <!-- Search Box -->
+            <div class="search-container text-center">
+                <div class="search-engines mb-2" id="searchEngines">
+                    <button class="search-engine-btn active" data-engine="google" title="Google">
+                        <i class="ti ti-brand-google"></i>
+                    </button>
+                    <button class="search-engine-btn" data-engine="bing" title="Bing">
+                        <i class="ti ti-brand-windows"></i>
+                    </button>
+                    <button class="search-engine-btn" data-engine="duckduckgo" title="DuckDuckGo">
+                        <span class="engine-text">DDG</span>
+                    </button>
+                    <button class="search-engine-btn" data-engine="yandex" title="Yandex">
+                        <span class="engine-text">Y</span>
+                    </button>
+                    <button class="search-engine-btn" data-engine="ecosia" title="Ecosia">
+                        <i class="ti ti-tree"></i>
+                    </button>
+                </div>
+                <input type="text" class="search-box" id="searchBox" 
+                       placeholder="Search Google..." onkeypress="handleSearch(event)">
+            </div>
+            
+            <div class="row">
+                <!-- Left Column - Categories -->
+                <div class="col-lg-8 col-md-7">
+                    <!-- Categories Container -->
+                    <div id="categoriesContainer">
+                        <!-- Categories will be loaded here -->
+                    </div>
+                    
+                    <!-- Add Category Button -->
+                    <div class="text-center mt-3">
+                        <button class="btn-icon btn-primary" onclick="addCategory()" title="Add New Category">
+                            <i class="ti ti-plus"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- No Categories Info -->
+                    <div id="noCategoriesInfo" class="empty-state" style="display: none;">
+                        <i class="ti ti-folder-plus"></i>
+                        <h5 id="noCategoriesTitle">No categories yet</h5>
+                        <p id="noCategoriesText">Click the + button above to create your first category</p>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Widgets -->
+                <div class="col-lg-4 col-md-5">
+                    <!-- Clock & Date -->
+                    <div class="widget-box">
+                        <div id="currentTime" class="clock-time"></div>
+                        <div id="currentDate" class="clock-date"></div>
+                    </div>
+                    
+                    <!-- Calendar -->
+                    <div class="widget-box">
+                        <div class="calendar-header">
+                            <button class="btn-icon" id="prevMonth"><i class="ti ti-chevron-left"></i></button>
+                            <div id="calendarTitle" class="calendar-title">Ağustos 2023</div>
+                            <button class="btn-icon" id="nextMonth"><i class="ti ti-chevron-right"></i></button>
+                        </div>
+                        <div id="calendarContainer" class="calendar-container">
+                            <!-- Calendar will be rendered here -->
+                        </div>
+                    </div>
+                    
+                    <!-- Notes -->
+                    <div class="widget-box">
+                        <textarea class="notes-textarea" id="notesArea" 
+                                  placeholder="Write your notes here..."></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <div class="logo">
+                <img src="src/img/cagatayuresin-logo.png" alt="curesins Logo" id="footerLogo" class="seahorse-logo">
+            </div>
+            <div class="powered-by">powered by <a href="https://github.com/cagatayuresin" target="_blank">cagatayuresin</a></div>
+        </div>
+    </div>
+
+    <!-- Delete Zone -->
+    <div class="delete-zone" id="deleteZone">
+        <i class="ti ti-trash"></i>
+    </div>
+
+    <!-- Custom Modal -->
+    <div class="modal-overlay" id="customModal">
+        <div class="modal-content">
+            <h4 class="modal-title" id="modalTitle">Modal Title</h4>
+            <div id="modalBody">
+                <!-- Modal content here -->
+            </div>
+            <div class="d-flex justify-content-end gap-2 mt-3">
+                <button class="btn-icon" onclick="closeModal()">
+                    <i class="ti ti-x"></i>
+                </button>
+                <button class="btn-icon btn-primary" id="modalConfirmBtn" onclick="confirmModal()">
+                    <i class="ti ti-check"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden file input for import -->
+    <input type="file" id="fileInput" accept=".json" style="display: none;" onchange="handleFileImport(event)">
+
+    <!-- External Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
