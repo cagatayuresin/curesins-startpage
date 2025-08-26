@@ -1,7 +1,5 @@
 # curesins startpage
 
----
-
 ![curesins startpage logo](src/img/favicon.png)
 
 ---
@@ -50,8 +48,6 @@ Created by [Cagatay URESIN](https://github.com/cagatayuresin)
 ### 🚀 [Launch the Live Demo Now](https://cagatayuresin.github.io/curesins-startpage/)
 
 Try the live demo and see how you can customize your own startpage. No installation required!
-
-[![curesins startpage Demo](src/img/screenshot.png)](https://cagatayuresin.github.io/curesins-startpage/)
 
 ## Installation
 
